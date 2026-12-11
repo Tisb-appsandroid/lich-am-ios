@@ -15,7 +15,7 @@ jobs:
 
       - name: Giải nén source
         run: |
-          unzip -q lich-am-ios-source.zip
+          unzip -oq lich-am-ios-source.zip
           ls
 
       - name: Cài XcodeGen
